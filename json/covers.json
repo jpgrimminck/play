@@ -1,5 +1,5 @@
 {
-  "totalCovers": 138,
+  "totalCovers": 139,
   "covers": [
     {
       "id": 1,
@@ -3182,6 +3182,17 @@
       "artista": "Domingo",
       "uploadedAt": "2026-12-03T19:51:03.513Z",
       "uploadId": "190bb9f3-1046-4106-a180-236ec66edc9e"
+    },
+    {
+      "id": 139,
+      "nombre": "Fiür Elise (Piano Version)",
+      "artistaIds": [
+        "ART-071"
+      ],
+      "tipo": "c",
+      "artista": "Juan José",
+      "uploadedAt": "2026-12-03T21:18:22.151Z",
+      "uploadId": "5c559035-a3d4-4840-9688-c0f488b894ac"
     }
   ],
   "artistas": [
