@@ -1,5 +1,5 @@
 {
-  "totalCovers": 137,
+  "totalCovers": 138,
   "covers": [
     {
       "id": 1,
@@ -3171,6 +3171,17 @@
       "artista": "Agustín",
       "uploadedAt": "2026-11-27T20:18:08.905Z",
       "uploadId": "fb3d495a-730e-418f-8a64-4dbe3881a248"
+    },
+    {
+      "id": 138,
+      "nombre": "Mariposa Tecnicolor",
+      "artistaIds": [
+        "ART-E834E7078D6244808FF1DCFBE97EB7A4"
+      ],
+      "tipo": "c",
+      "artista": "Domingo",
+      "uploadedAt": "2026-12-03T19:51:03.513Z",
+      "uploadId": "190bb9f3-1046-4106-a180-236ec66edc9e"
     }
   ],
   "artistas": [
