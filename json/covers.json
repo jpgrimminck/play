@@ -1,5 +1,5 @@
 {
-  "totalCovers": 139,
+  "totalCovers": 140,
   "covers": [
     {
       "id": 1,
@@ -3193,6 +3193,17 @@
       "artista": "Juan José",
       "uploadedAt": "2026-12-03T21:18:22.151Z",
       "uploadId": "5c559035-a3d4-4840-9688-c0f488b894ac"
+    },
+    {
+      "id": 140,
+      "nombre": "Piano Chistoso",
+      "artistaIds": [
+        "ART-035"
+      ],
+      "tipo": "c",
+      "artista": "Agustín",
+      "uploadedAt": "2026-12-04T20:40:53.409Z",
+      "uploadId": "014710fc-1f80-48c2-8087-4d31a76c37a1"
     }
   ],
   "artistas": [
