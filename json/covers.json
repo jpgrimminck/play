@@ -1,5 +1,5 @@
 {
-  "totalCovers": 140,
+  "totalCovers": 141,
   "covers": [
     {
       "id": 1,
@@ -3204,6 +3204,17 @@
       "artista": "Agustín",
       "uploadedAt": "2026-12-04T20:40:53.409Z",
       "uploadId": "014710fc-1f80-48c2-8087-4d31a76c37a1"
+    },
+    {
+      "id": 141,
+      "nombre": "La polka de los perros",
+      "artistaIds": [
+        "ART-E834E7078D6244808FF1DCFBE97EB7A4"
+      ],
+      "tipo": "c",
+      "artista": "Domingo",
+      "uploadedAt": "2026-12-17T12:18:23.884Z",
+      "uploadId": "bce0082f-00ea-4d83-98ca-b26d600348c8"
     }
   ],
   "artistas": [
