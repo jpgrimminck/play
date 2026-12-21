@@ -1,5 +1,5 @@
 {
-  "totalCovers": 141,
+  "totalCovers": 142,
   "covers": [
     {
       "id": 1,
@@ -3215,6 +3215,18 @@
       "artista": "Domingo",
       "uploadedAt": "2026-12-17T12:18:23.884Z",
       "uploadId": "bce0082f-00ea-4d83-98ca-b26d600348c8"
+    },
+    {
+      "id": 142,
+      "nombre": "Una Amiga",
+      "artistaIds": [
+        "ART-021",
+        "ART-020"
+      ],
+      "tipo": "c",
+      "artista": "Emma y Martín",
+      "uploadedAt": "2026-12-21T18:45:46.456Z",
+      "uploadId": "6e683090-4be3-4ae1-bb9f-6c696c5ae4a9"
     }
   ],
   "artistas": [
