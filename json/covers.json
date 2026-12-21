@@ -1,5 +1,5 @@
 {
-  "totalCovers": 143,
+  "totalCovers": 144,
   "covers": [
     {
       "id": 1,
@@ -3238,6 +3238,17 @@
       "artista": "Clarita",
       "uploadedAt": "2026-12-21T21:00:15.917Z",
       "uploadId": "128f8dd7-4205-4761-a4d2-1602f141272c"
+    },
+    {
+      "id": 144,
+      "nombre": "Friendship",
+      "artistaIds": [
+        "ART-030"
+      ],
+      "tipo": "i",
+      "artista": "Clarita",
+      "uploadedAt": "2026-12-21T21:04:50.449Z",
+      "uploadId": "49f7ef31-7750-4ad1-be19-3c28bc41200b"
     }
   ],
   "artistas": [
