@@ -1,5 +1,5 @@
 {
-  "totalCovers": 144,
+  "totalCovers": 145,
   "covers": [
     {
       "id": 1,
@@ -3249,6 +3249,17 @@
       "artista": "Clarita",
       "uploadedAt": "2026-12-21T21:04:50.449Z",
       "uploadId": "49f7ef31-7750-4ad1-be19-3c28bc41200b"
+    },
+    {
+      "id": 145,
+      "nombre": "Do Re Mi",
+      "artistaIds": [
+        "ART-E834E7078D6244808FF1DCFBE97EB7A4"
+      ],
+      "tipo": "c",
+      "artista": "Domingo",
+      "uploadedAt": "2026-12-29T13:36:08.513Z",
+      "uploadId": "1a1b0b40-33ae-45f6-b8d1-cdf93986f3d1"
     }
   ],
   "artistas": [
